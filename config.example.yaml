@@ -1,0 +1,26 @@
+# knocker config — tap palmrest to fire hotkeys
+# default location: ~/.config/knocker/config.yaml
+
+# detection tuning
+sensitivity: 0.18          # g, peak magnitude to register a tap (lower = more sensitive)
+lateral_threshold: 0.05    # min |xImpulse| to classify as side tap (run --calibrate to tune)
+cooldown_ms: 450           # minimum gap between fires
+integrate_ms: 150          # impulse integration window after peak
+flip_x: false              # set true if left/right are swapped
+ignore_center: true        # ignore taps without clear lateral component
+verbose: false             # log every event
+
+# bindings — each key combo can mix modifiers (cmd/shift/alt/ctrl) + one main key
+left:
+  keys: [cmd, left]        # previous Space
+
+right:
+  keys: [cmd, right]       # next Space
+
+# center: (optional) for straight-down taps near center
+# center:
+#   shell: "osascript -e 'display notification \"tap\" with title \"knocker\"'"
+
+# — shell action example —
+# left:
+#   shell: "open -a 'Mission Control'"

@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"cd /Users/go/develop/seismo && go mod tidy 2>&1 | tail -10 && go vet ./... 2>&1 && go build -o seismo ./cmd/seismo 2>&1 && echo \\\"build ok\\\" && ls -lh seismo; echo \\\"---\\\"; ./seismo -h 2>&...",
+  "error": "Exit code 127\ncmd/seismo/main.go:30:12: pattern ../../web/index.html: invalid pattern syntax\n---\n(eval):1: no such file or directory: ./seismo\n[rerun: b24]",
+  "timestamp": "2026-04-15T06:10:18.834Z",
+  "retry_count": 1
+}
